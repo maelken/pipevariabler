@@ -24,7 +24,7 @@ Pipe Variabler hjælper dig med at planlægge dit Minecraft storage room ved at 
 
 ### Organisation
 - **Tabs** - Organiser kister i kategorier (fx Woods, Blocks, Plants)
-- **Søgning** - Find items hurtigt blandt 1.400+ Minecraft items (kurateret survival-liste)
+- **Søgning** - Find items hurtigt blandt 1.650+ Minecraft items (synkroniseret med [Variabler](https://madsoladen.dk/Variabler/))
 - **Visninger** - Skift mellem grid og liste for både sidebar og kister
 - **Kistehøjde** - Lav / Mellem / Høj / Fri (vokser med indholdet)
 - **Chest icons** - Tilpas kiste-ikoner med alle Minecraft billeder
@@ -64,7 +64,7 @@ src/
 ├── dnd/             # Drag-and-drop-laget (ID-skema, collision, drag-handlers)
 ├── lib/             # Delt logik (item-katalog, profil-kodning)
 ├── scss/            # Stylesheets
-├── data.json        # Item-katalog (kurateret, kun survival-items)
+├── data.json        # Item-katalog (alle variabler fra madsoladen.dk/Variabler)
 └── spriteMap.json   # Sprite-positioner for ikonerne
 ```
 
@@ -87,7 +87,7 @@ Alle item-ikoner kommer fra [mc.nerothe.com](https://mc.nerothe.com/) (64x64, pr
 **Sådan opdateres ikonerne** (fx til en ny Minecraft-version):
 1. Hent ikon-pakken (zip) fra [mc.nerothe.com](https://mc.nerothe.com/)
 2. Filerne hedder `minecraft_<item>.png` - fjern `minecraft_`-prefixet og kopiér dem til `public/assets/images/icons/`
-3. Tilføj de nye items i `src/data.json` ved siden af relaterede items (listen er kurateret: kun survival-items, grupperet i familier)
+3. Tilføj de nye items i `src/data.json` (eller sync hele kataloget fra [Variabler](https://madsoladen.dk/Variabler/) via Export-CSV)
 4. Kør `node scripts/generate-sprites.cjs` fra roden
 5. Kør `ffmpeg -y -i public/assets/images/spritesheet.png -lossless 1 -compression_level 6 public/assets/images/spritesheet.webp`
 6. Opdater evt. skabelonen `public/presets/ivers_kisterum.json` så nye items ligger i en passende kiste
