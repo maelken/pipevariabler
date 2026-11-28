@@ -8369,9 +8369,1461 @@
     "width": 64,
     "height": 64
   },
+  "bedrock.png": {
+    "x": 2368,
+    "y": 1664,
+    "width": 64,
+    "height": 64
+  },
+  "petrified_oak_slab.png": {
+    "x": 2368,
+    "y": 1728,
+    "width": 64,
+    "height": 64
+  },
+  "farmland.png": {
+    "x": 2368,
+    "y": 1792,
+    "width": 64,
+    "height": 64
+  },
+  "infested_stone.png": {
+    "x": 2368,
+    "y": 1856,
+    "width": 64,
+    "height": 64
+  },
+  "infested_cobblestone.png": {
+    "x": 2368,
+    "y": 1920,
+    "width": 64,
+    "height": 64
+  },
+  "infested_stone_bricks.png": {
+    "x": 2368,
+    "y": 1984,
+    "width": 64,
+    "height": 64
+  },
+  "infested_mossy_stone_bricks.png": {
+    "x": 2368,
+    "y": 2048,
+    "width": 64,
+    "height": 64
+  },
+  "infested_cracked_stone_bricks.png": {
+    "x": 2368,
+    "y": 2112,
+    "width": 64,
+    "height": 64
+  },
+  "infested_chiseled_stone_bricks.png": {
+    "x": 2368,
+    "y": 2176,
+    "width": 64,
+    "height": 64
+  },
+  "end_portal_frame.png": {
+    "x": 2368,
+    "y": 2240,
+    "width": 64,
+    "height": 64
+  },
+  "command_block.png": {
+    "x": 2368,
+    "y": 2304,
+    "width": 64,
+    "height": 64
+  },
+  "barrier.png": {
+    "x": 0,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "chorus_plant.png": {
+    "x": 64,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "dirt_path.png": {
+    "x": 128,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "repeating_command_block.png": {
+    "x": 192,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "chain_command_block.png": {
+    "x": 256,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "structure_void.png": {
+    "x": 320,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "structure_block.png": {
+    "x": 384,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "elder_guardian_spawn_egg.png": {
+    "x": 448,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "wither_skeleton_spawn_egg.png": {
+    "x": 512,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "stray_spawn_egg.png": {
+    "x": 576,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "husk_spawn_egg.png": {
+    "x": 640,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "zombie_villager_spawn_egg.png": {
+    "x": 704,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "skeleton_horse_spawn_egg.png": {
+    "x": 768,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "zombie_horse_spawn_egg.png": {
+    "x": 832,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "donkey_spawn_egg.png": {
+    "x": 896,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "mule_spawn_egg.png": {
+    "x": 960,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "evoker_spawn_egg.png": {
+    "x": 1024,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "vex_spawn_egg.png": {
+    "x": 1088,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "vindicator_spawn_egg.png": {
+    "x": 1152,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "creeper_spawn_egg.png": {
+    "x": 1216,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "skeleton_spawn_egg.png": {
+    "x": 1280,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "spider_spawn_egg.png": {
+    "x": 1344,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "zombie_spawn_egg.png": {
+    "x": 1408,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "slime_spawn_egg.png": {
+    "x": 1472,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "ghast_spawn_egg.png": {
+    "x": 1536,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "zombified_piglin_spawn_egg.png": {
+    "x": 1600,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "enderman_spawn_egg.png": {
+    "x": 1664,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "cave_spider_spawn_egg.png": {
+    "x": 1728,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "silverfish_spawn_egg.png": {
+    "x": 1792,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "blaze_spawn_egg.png": {
+    "x": 1856,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "magma_cube_spawn_egg.png": {
+    "x": 1920,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "bat_spawn_egg.png": {
+    "x": 1984,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "witch_spawn_egg.png": {
+    "x": 2048,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "endermite_spawn_egg.png": {
+    "x": 2112,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "guardian_spawn_egg.png": {
+    "x": 2176,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "shulker_spawn_egg.png": {
+    "x": 2240,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "pig_spawn_egg.png": {
+    "x": 2304,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "sheep_spawn_egg.png": {
+    "x": 2368,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "cow_spawn_egg.png": {
+    "x": 2432,
+    "y": 0,
+    "width": 64,
+    "height": 64
+  },
+  "chicken_spawn_egg.png": {
+    "x": 2432,
+    "y": 64,
+    "width": 64,
+    "height": 64
+  },
+  "squid_spawn_egg.png": {
+    "x": 2432,
+    "y": 128,
+    "width": 64,
+    "height": 64
+  },
+  "wolf_spawn_egg.png": {
+    "x": 2432,
+    "y": 192,
+    "width": 64,
+    "height": 64
+  },
+  "mooshroom_spawn_egg.png": {
+    "x": 2432,
+    "y": 256,
+    "width": 64,
+    "height": 64
+  },
+  "ocelot_spawn_egg.png": {
+    "x": 2432,
+    "y": 320,
+    "width": 64,
+    "height": 64
+  },
+  "horse_spawn_egg.png": {
+    "x": 2432,
+    "y": 384,
+    "width": 64,
+    "height": 64
+  },
+  "rabbit_spawn_egg.png": {
+    "x": 2432,
+    "y": 448,
+    "width": 64,
+    "height": 64
+  },
+  "polar_bear_spawn_egg.png": {
+    "x": 2432,
+    "y": 512,
+    "width": 64,
+    "height": 64
+  },
+  "llama_spawn_egg.png": {
+    "x": 2432,
+    "y": 576,
+    "width": 64,
+    "height": 64
+  },
+  "parrot_spawn_egg.png": {
+    "x": 2432,
+    "y": 640,
+    "width": 64,
+    "height": 64
+  },
+  "villager_spawn_egg.png": {
+    "x": 2432,
+    "y": 704,
+    "width": 64,
+    "height": 64
+  },
+  "command_block_minecart.png": {
+    "x": 2432,
+    "y": 768,
+    "width": 64,
+    "height": 64
+  },
+  "knowledge_book.png": {
+    "x": 2432,
+    "y": 832,
+    "width": 64,
+    "height": 64
+  },
+  "orange_poplar_leaves.png": {
+    "x": 2432,
+    "y": 896,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_boat.png": {
+    "x": 2432,
+    "y": 960,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_chest_boat.png": {
+    "x": 2432,
+    "y": 1024,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_door.png": {
+    "x": 2432,
+    "y": 1088,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_fence.png": {
+    "x": 2432,
+    "y": 1152,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_fence_gate.png": {
+    "x": 2432,
+    "y": 1216,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_hanging_sign.png": {
+    "x": 2432,
+    "y": 1280,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_log.png": {
+    "x": 2432,
+    "y": 1344,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_planks.png": {
+    "x": 2432,
+    "y": 1408,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_sapling.png": {
+    "x": 2432,
+    "y": 1472,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_shelf.png": {
+    "x": 2432,
+    "y": 1536,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_sign.png": {
+    "x": 2432,
+    "y": 1600,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_slab.png": {
+    "x": 2432,
+    "y": 1664,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_stairs.png": {
+    "x": 2432,
+    "y": 1728,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_trapdoor.png": {
+    "x": 2432,
+    "y": 1792,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_wood.png": {
+    "x": 2432,
+    "y": 1856,
+    "width": 64,
+    "height": 64
+  },
+  "red_poplar_leaves.png": {
+    "x": 2432,
+    "y": 1920,
+    "width": 64,
+    "height": 64
+  },
+  "stripped_poplar_log.png": {
+    "x": 2432,
+    "y": 1984,
+    "width": 64,
+    "height": 64
+  },
+  "stripped_poplar_wood.png": {
+    "x": 2432,
+    "y": 2048,
+    "width": 64,
+    "height": 64
+  },
+  "yellow_poplar_leaves.png": {
+    "x": 2432,
+    "y": 2112,
+    "width": 64,
+    "height": 64
+  },
+  "budding_amethyst.png": {
+    "x": 2432,
+    "y": 2176,
+    "width": 64,
+    "height": 64
+  },
+  "infested_deepslate.png": {
+    "x": 2432,
+    "y": 2240,
+    "width": 64,
+    "height": 64
+  },
+  "reinforced_deepslate.png": {
+    "x": 2432,
+    "y": 2304,
+    "width": 64,
+    "height": 64
+  },
+  "red_shrub.png": {
+    "x": 2432,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "shelf_mushroom.png": {
+    "x": 0,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_button.png": {
+    "x": 64,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "poplar_pressure_plate.png": {
+    "x": 128,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "suspicious_gravel.png": {
+    "x": 192,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "suspicious_sand.png": {
+    "x": 256,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "trial_spawner.png": {
+    "x": 320,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "vault.png": {
+    "x": 384,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "allay_spawn_egg.png": {
+    "x": 448,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "armadillo_spawn_egg.png": {
+    "x": 512,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "axolotl_spawn_egg.png": {
+    "x": 576,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "bee_spawn_egg.png": {
+    "x": 640,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "bogged_spawn_egg.png": {
+    "x": 704,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "breeze_spawn_egg.png": {
+    "x": 768,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "camel_husk_spawn_egg.png": {
+    "x": 832,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "camel_spawn_egg.png": {
+    "x": 896,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "cat_spawn_egg.png": {
+    "x": 960,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "cod_spawn_egg.png": {
+    "x": 1024,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "copper_golem_spawn_egg.png": {
+    "x": 1088,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "creaking_spawn_egg.png": {
+    "x": 1152,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "dolphin_spawn_egg.png": {
+    "x": 1216,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "drowned_spawn_egg.png": {
+    "x": 1280,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "ender_dragon_spawn_egg.png": {
+    "x": 1344,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "fox_spawn_egg.png": {
+    "x": 1408,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "frog_spawn_egg.png": {
+    "x": 1472,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "glow_squid_spawn_egg.png": {
+    "x": 1536,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "goat_spawn_egg.png": {
+    "x": 1600,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "happy_ghast_spawn_egg.png": {
+    "x": 1664,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "hoglin_spawn_egg.png": {
+    "x": 1728,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "iron_golem_spawn_egg.png": {
+    "x": 1792,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "nautilus_spawn_egg.png": {
+    "x": 1856,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "panda_spawn_egg.png": {
+    "x": 1920,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "parched_spawn_egg.png": {
+    "x": 1984,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "phantom_spawn_egg.png": {
+    "x": 2048,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "piglin_brute_spawn_egg.png": {
+    "x": 2112,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "piglin_spawn_egg.png": {
+    "x": 2176,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "pillager_spawn_egg.png": {
+    "x": 2240,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "pufferfish_spawn_egg.png": {
+    "x": 2304,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "ravager_spawn_egg.png": {
+    "x": 2368,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "salmon_spawn_egg.png": {
+    "x": 2432,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "sniffer_spawn_egg.png": {
+    "x": 2496,
+    "y": 0,
+    "width": 64,
+    "height": 64
+  },
+  "snow_golem_spawn_egg.png": {
+    "x": 2496,
+    "y": 64,
+    "width": 64,
+    "height": 64
+  },
+  "strider_spawn_egg.png": {
+    "x": 2496,
+    "y": 128,
+    "width": 64,
+    "height": 64
+  },
+  "sulfur_cube_spawn_egg.png": {
+    "x": 2496,
+    "y": 192,
+    "width": 64,
+    "height": 64
+  },
+  "tadpole_spawn_egg.png": {
+    "x": 2496,
+    "y": 256,
+    "width": 64,
+    "height": 64
+  },
+  "trader_llama_spawn_egg.png": {
+    "x": 2496,
+    "y": 320,
+    "width": 64,
+    "height": 64
+  },
+  "tropical_fish_spawn_egg.png": {
+    "x": 2496,
+    "y": 384,
+    "width": 64,
+    "height": 64
+  },
+  "turtle_spawn_egg.png": {
+    "x": 2496,
+    "y": 448,
+    "width": 64,
+    "height": 64
+  },
+  "wandering_trader_spawn_egg.png": {
+    "x": 2496,
+    "y": 512,
+    "width": 64,
+    "height": 64
+  },
+  "warden_spawn_egg.png": {
+    "x": 2496,
+    "y": 576,
+    "width": 64,
+    "height": 64
+  },
+  "wither_spawn_egg.png": {
+    "x": 2496,
+    "y": 640,
+    "width": 64,
+    "height": 64
+  },
+  "zoglin_spawn_egg.png": {
+    "x": 2496,
+    "y": 704,
+    "width": 64,
+    "height": 64
+  },
+  "zombie_nautilus_spawn_egg.png": {
+    "x": 2496,
+    "y": 768,
+    "width": 64,
+    "height": 64
+  },
+  "debug_stick.png": {
+    "x": 2496,
+    "y": 832,
+    "width": 64,
+    "height": 64
+  },
+  "jigsaw.png": {
+    "x": 2496,
+    "y": 896,
+    "width": 64,
+    "height": 64
+  },
+  "light.png": {
+    "x": 2496,
+    "y": 960,
+    "width": 64,
+    "height": 64
+  },
+  "test_block.png": {
+    "x": 2496,
+    "y": 1024,
+    "width": 64,
+    "height": 64
+  },
+  "test_instance_block.png": {
+    "x": 2496,
+    "y": 1088,
+    "width": 64,
+    "height": 64
+  },
+  "frogspawn.png": {
+    "x": 2496,
+    "y": 1152,
+    "width": 64,
+    "height": 64
+  },
+  "straw_bed.png": {
+    "x": 2496,
+    "y": 1216,
+    "width": 64,
+    "height": 64
+  },
+  "black_concrete_slab.png": {
+    "x": 2496,
+    "y": 1280,
+    "width": 64,
+    "height": 64
+  },
+  "black_concrete_stairs.png": {
+    "x": 2496,
+    "y": 1344,
+    "width": 64,
+    "height": 64
+  },
+  "black_wool_slab.png": {
+    "x": 2496,
+    "y": 1408,
+    "width": 64,
+    "height": 64
+  },
+  "black_wool_stairs.png": {
+    "x": 2496,
+    "y": 1472,
+    "width": 64,
+    "height": 64
+  },
+  "blue_concrete_slab.png": {
+    "x": 2496,
+    "y": 1536,
+    "width": 64,
+    "height": 64
+  },
+  "blue_concrete_stairs.png": {
+    "x": 2496,
+    "y": 1600,
+    "width": 64,
+    "height": 64
+  },
+  "blue_wool_slab.png": {
+    "x": 2496,
+    "y": 1664,
+    "width": 64,
+    "height": 64
+  },
+  "blue_wool_stairs.png": {
+    "x": 2496,
+    "y": 1728,
+    "width": 64,
+    "height": 64
+  },
+  "brown_concrete_slab.png": {
+    "x": 2496,
+    "y": 1792,
+    "width": 64,
+    "height": 64
+  },
+  "brown_concrete_stairs.png": {
+    "x": 2496,
+    "y": 1856,
+    "width": 64,
+    "height": 64
+  },
+  "brown_wool_slab.png": {
+    "x": 2496,
+    "y": 1920,
+    "width": 64,
+    "height": 64
+  },
+  "brown_wool_stairs.png": {
+    "x": 2496,
+    "y": 1984,
+    "width": 64,
+    "height": 64
+  },
+  "cyan_concrete_slab.png": {
+    "x": 2496,
+    "y": 2048,
+    "width": 64,
+    "height": 64
+  },
+  "cyan_concrete_stairs.png": {
+    "x": 2496,
+    "y": 2112,
+    "width": 64,
+    "height": 64
+  },
+  "cyan_wool_slab.png": {
+    "x": 2496,
+    "y": 2176,
+    "width": 64,
+    "height": 64
+  },
+  "cyan_wool_stairs.png": {
+    "x": 2496,
+    "y": 2240,
+    "width": 64,
+    "height": 64
+  },
+  "gray_concrete_slab.png": {
+    "x": 2496,
+    "y": 2304,
+    "width": 64,
+    "height": 64
+  },
+  "gray_concrete_stairs.png": {
+    "x": 2496,
+    "y": 2368,
+    "width": 64,
+    "height": 64
+  },
+  "gray_wool_slab.png": {
+    "x": 2496,
+    "y": 2432,
+    "width": 64,
+    "height": 64
+  },
+  "gray_wool_stairs.png": {
+    "x": 0,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "green_concrete_slab.png": {
+    "x": 64,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "green_concrete_stairs.png": {
+    "x": 128,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "green_wool_slab.png": {
+    "x": 192,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "green_wool_stairs.png": {
+    "x": 256,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_blue_concrete_slab.png": {
+    "x": 320,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_blue_concrete_stairs.png": {
+    "x": 384,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_blue_wool_slab.png": {
+    "x": 448,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_blue_wool_stairs.png": {
+    "x": 512,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_gray_concrete_slab.png": {
+    "x": 576,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_gray_concrete_stairs.png": {
+    "x": 640,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_gray_wool_slab.png": {
+    "x": 704,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "light_gray_wool_stairs.png": {
+    "x": 768,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "lime_concrete_slab.png": {
+    "x": 832,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "lime_concrete_stairs.png": {
+    "x": 896,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "lime_wool_slab.png": {
+    "x": 960,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "lime_wool_stairs.png": {
+    "x": 1024,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "magenta_concrete_slab.png": {
+    "x": 1088,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "magenta_concrete_stairs.png": {
+    "x": 1152,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "magenta_wool_slab.png": {
+    "x": 1216,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "magenta_wool_stairs.png": {
+    "x": 1280,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "orange_concrete_slab.png": {
+    "x": 1344,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "orange_concrete_stairs.png": {
+    "x": 1408,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "orange_wool_slab.png": {
+    "x": 1472,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "orange_wool_stairs.png": {
+    "x": 1536,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "pink_concrete_slab.png": {
+    "x": 1600,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "pink_concrete_stairs.png": {
+    "x": 1664,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "pink_wool_slab.png": {
+    "x": 1728,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "pink_wool_stairs.png": {
+    "x": 1792,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "purple_concrete_slab.png": {
+    "x": 1856,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "purple_concrete_stairs.png": {
+    "x": 1920,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "purple_wool_slab.png": {
+    "x": 1984,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "purple_wool_stairs.png": {
+    "x": 2048,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "red_concrete_slab.png": {
+    "x": 2112,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "red_concrete_stairs.png": {
+    "x": 2176,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "red_wool_slab.png": {
+    "x": 2240,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "red_wool_stairs.png": {
+    "x": 2304,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "white_concrete_slab.png": {
+    "x": 2368,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "white_concrete_stairs.png": {
+    "x": 2432,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "white_wool_slab.png": {
+    "x": 2496,
+    "y": 2496,
+    "width": 64,
+    "height": 64
+  },
+  "white_wool_stairs.png": {
+    "x": 2560,
+    "y": 0,
+    "width": 64,
+    "height": 64
+  },
+  "yellow_concrete_slab.png": {
+    "x": 2560,
+    "y": 64,
+    "width": 64,
+    "height": 64
+  },
+  "yellow_concrete_stairs.png": {
+    "x": 2560,
+    "y": 128,
+    "width": 64,
+    "height": 64
+  },
+  "yellow_wool_slab.png": {
+    "x": 2560,
+    "y": 192,
+    "width": 64,
+    "height": 64
+  },
+  "yellow_wool_stairs.png": {
+    "x": 2560,
+    "y": 256,
+    "width": 64,
+    "height": 64
+  },
+  "black_cushion.png": {
+    "x": 2560,
+    "y": 320,
+    "width": 64,
+    "height": 64
+  },
+  "blue_cushion.png": {
+    "x": 2560,
+    "y": 384,
+    "width": 64,
+    "height": 64
+  },
+  "brown_cushion.png": {
+    "x": 2560,
+    "y": 448,
+    "width": 64,
+    "height": 64
+  },
+  "cyan_cushion.png": {
+    "x": 2560,
+    "y": 512,
+    "width": 64,
+    "height": 64
+  },
+  "gray_cushion.png": {
+    "x": 2560,
+    "y": 576,
+    "width": 64,
+    "height": 64
+  },
+  "green_cushion.png": {
+    "x": 2560,
+    "y": 640,
+    "width": 64,
+    "height": 64
+  },
+  "light_blue_cushion.png": {
+    "x": 2560,
+    "y": 704,
+    "width": 64,
+    "height": 64
+  },
+  "light_gray_cushion.png": {
+    "x": 2560,
+    "y": 768,
+    "width": 64,
+    "height": 64
+  },
+  "lime_cushion.png": {
+    "x": 2560,
+    "y": 832,
+    "width": 64,
+    "height": 64
+  },
+  "magenta_cushion.png": {
+    "x": 2560,
+    "y": 896,
+    "width": 64,
+    "height": 64
+  },
+  "orange_cushion.png": {
+    "x": 2560,
+    "y": 960,
+    "width": 64,
+    "height": 64
+  },
+  "pink_cushion.png": {
+    "x": 2560,
+    "y": 1024,
+    "width": 64,
+    "height": 64
+  },
+  "purple_cushion.png": {
+    "x": 2560,
+    "y": 1088,
+    "width": 64,
+    "height": 64
+  },
+  "red_cushion.png": {
+    "x": 2560,
+    "y": 1152,
+    "width": 64,
+    "height": 64
+  },
+  "white_cushion.png": {
+    "x": 2560,
+    "y": 1216,
+    "width": 64,
+    "height": 64
+  },
+  "yellow_cushion.png": {
+    "x": 2560,
+    "y": 1280,
+    "width": 64,
+    "height": 64
+  },
+  "abandoned_camp_map.png": {
+    "x": 2560,
+    "y": 1344,
+    "width": 64,
+    "height": 64
+  },
+  "buried_ancient_city_map.png": {
+    "x": 2560,
+    "y": 1408,
+    "width": 64,
+    "height": 64
+  },
+  "buried_mineshaft_map.png": {
+    "x": 2560,
+    "y": 1472,
+    "width": 64,
+    "height": 64
+  },
+  "buried_treasure_map.png": {
+    "x": 2560,
+    "y": 1536,
+    "width": 64,
+    "height": 64
+  },
+  "buried_trial_chambers_map.png": {
+    "x": 2560,
+    "y": 1600,
+    "width": 64,
+    "height": 64
+  },
+  "desert_pyramid_map.png": {
+    "x": 2560,
+    "y": 1664,
+    "width": 64,
+    "height": 64
+  },
+  "desert_village_map.png": {
+    "x": 2560,
+    "y": 1728,
+    "width": 64,
+    "height": 64
+  },
+  "jungle_pyramid_map.png": {
+    "x": 2560,
+    "y": 1792,
+    "width": 64,
+    "height": 64
+  },
+  "ocean_monument_map.png": {
+    "x": 2560,
+    "y": 1856,
+    "width": 64,
+    "height": 64
+  },
+  "plains_village_map.png": {
+    "x": 2560,
+    "y": 1920,
+    "width": 64,
+    "height": 64
+  },
+  "savanna_village_map.png": {
+    "x": 2560,
+    "y": 1984,
+    "width": 64,
+    "height": 64
+  },
+  "snowy_village_map.png": {
+    "x": 2560,
+    "y": 2048,
+    "width": 64,
+    "height": 64
+  },
+  "swamp_hut_map.png": {
+    "x": 2560,
+    "y": 2112,
+    "width": 64,
+    "height": 64
+  },
+  "taiga_village_map.png": {
+    "x": 2560,
+    "y": 2176,
+    "width": 64,
+    "height": 64
+  },
+  "warm_ocean_ruins_map.png": {
+    "x": 2560,
+    "y": 2240,
+    "width": 64,
+    "height": 64
+  },
+  "woodland_mansion_map.png": {
+    "x": 2560,
+    "y": 2304,
+    "width": 64,
+    "height": 64
+  },
   "_meta": {
-    "width": 2432,
-    "height": 2368,
+    "width": 2624,
+    "height": 2560,
     "image": "/assets/images/spritesheet.png"
   }
 }

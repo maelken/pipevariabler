@@ -13,8 +13,8 @@
  *   1. Download the icon pack (zip) for the new version from https://mc.nerothe.com/
  *   2. The files are named "minecraft_<item>.png" - strip the "minecraft_" prefix
  *      and copy them into public/assets/images/icons/ (overwrite existing)
- *   3. Add the new items to src/data.json ({item, variable, image}) next to
- *      related items - the list is curated: survival-only, grouped in families
+ *   3. Add the new items to src/data.json ({item, variable, image}), or sync
+ *      the full catalog from https://madsoladen.dk/Variabler/ (Export CSV)
  *   4. Run:  node scripts/generate-sprites.cjs
  *      (converts to webp automatically via ffmpeg - the app LOADS THE WEBP,
  *       so the sheet is broken until that step has run)
